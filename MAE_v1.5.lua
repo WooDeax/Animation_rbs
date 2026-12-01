@@ -365,8 +365,8 @@ deleteBtn.TextColor3 = Color3.fromRGB(211, 133, 130)
 exportBtn.TextColor3 = C.blue
 
 local row3 = makeRow(3, rowHeight)
-local trimBeforeBtn = makeButton(row3, "Trim before", UDim2.new(1/3, -4, 1, 0), C.panel2, actionFontSize)
-local trimAfterBtn = makeButton(row3, "Trim after", UDim2.new(1/3, -4, 1, 0), C.panel2, actionFontSize)
+local trimBeforeBtn = makeButton(row3, "< Del", UDim2.new(1/3, -4, 1, 0), C.panel2, actionFontSize)
+local trimAfterBtn = makeButton(row3, "Del >", UDim2.new(1/3, -4, 1, 0), C.panel2, actionFontSize)
 local clearAllBtn = makeButton(row3, "Clear", UDim2.new(1/3, -4, 1, 0), C.panel2, actionFontSize)
 trimBeforeBtn.TextColor3 = C.muted
 trimAfterBtn.TextColor3 = C.muted
