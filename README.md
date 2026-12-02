@@ -17,7 +17,7 @@ loadstring((game:HttpGet("https://raw.githubusercontent.com/WooDeax/Animation_rb
 Save animations from almost any Roblox game.
 
 ```lua
-loadstring((game:HttpGet("https://raw.githubusercontent.com/WooDeax/Animation_rbs/refs/heads/main/MAE_v1.5.lua", true):gsub("\226\128[\139\140\141\175]", ""):gsub("\239\187\191", "")))()
+loadstring((game:HttpGet("https://raw.githubusercontent.com/WooDeax/Animation_rbs/refs/heads/main/MAE v1.5.lua", true):gsub("\226\128[\139\140\141\175]", ""):gsub("\239\187\191", "")))()
 ```
 
 ### 📝 Notes
