@@ -1,5 +1,5 @@
-loadstring((game:HttpGet("https://raw.githubusercontent.com/WooDeax/Animation_rbs/refs/heads/main/MAE_v1.5.lua", true")))()
+Сборник скриптов:
 
-If it doesn't start, try this:
-
+Redz Hub BF:
 loadstring((game:HttpGet("https://raw.githubusercontent.com/WooDeax/Animation_rbs/refs/heads/main/MAE_v1.5.lua", true):gsub("\226\128[\139\140\141\175]", ""):gsub("\239\187\191", "")))()
+
